@@ -1,0 +1,1569 @@
+{
+  "v0": [
+    {
+      "id": "hybrid_2d512_r2_t4",
+      "kind": "2d",
+      "size": 512,
+      "solver": "hybrid",
+      "ranks": 2,
+      "threads": 4,
+      "rhs": "manufactured",
+      "flags": [],
+      "reference": "results/v0/recorded/profiling/hybrid/hybrid_2d512_r2_t4.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "hybrid_2d512_r4_t2",
+      "kind": "2d",
+      "size": 512,
+      "solver": "hybrid",
+      "ranks": 4,
+      "threads": 2,
+      "rhs": "manufactured",
+      "flags": [],
+      "reference": "results/v0/recorded/profiling/hybrid/hybrid_2d512_r4_t2.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "hybrid_3d128_r2_t4",
+      "kind": "3d",
+      "size": 128,
+      "solver": "hybrid",
+      "ranks": 2,
+      "threads": 4,
+      "rhs": "manufactured",
+      "flags": [],
+      "reference": "results/v0/recorded/profiling/hybrid/hybrid_3d128_r2_t4.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "hybrid_3d128_r4_t2",
+      "kind": "3d",
+      "size": 128,
+      "solver": "hybrid",
+      "ranks": 4,
+      "threads": 2,
+      "rhs": "manufactured",
+      "flags": [],
+      "reference": "results/v0/recorded/profiling/hybrid/hybrid_3d128_r4_t2.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "mpi_2d512_r8",
+      "kind": "2d",
+      "size": 512,
+      "solver": "mpi",
+      "ranks": 8,
+      "threads": 1,
+      "rhs": "manufactured",
+      "flags": [],
+      "reference": "results/v0/recorded/profiling/mpi/mpi_2d512_r8.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "mpi_3d128_r8",
+      "kind": "3d",
+      "size": 128,
+      "solver": "mpi",
+      "ranks": 8,
+      "threads": 1,
+      "rhs": "manufactured",
+      "flags": [],
+      "reference": "results/v0/recorded/profiling/mpi/mpi_3d128_r8.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "openmp_2d512_t8",
+      "kind": "2d",
+      "size": 512,
+      "solver": "openmp",
+      "ranks": 1,
+      "threads": 8,
+      "rhs": "manufactured",
+      "flags": [],
+      "reference": "results/v0/recorded/profiling/openmp/openmp_2d512_t8.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "openmp_3d128_t8",
+      "kind": "3d",
+      "size": 128,
+      "solver": "openmp",
+      "ranks": 1,
+      "threads": 8,
+      "rhs": "manufactured",
+      "flags": [],
+      "reference": "results/v0/recorded/profiling/openmp/openmp_3d128_t8.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "example_serial_2d512",
+      "kind": "2d",
+      "size": 512,
+      "solver": "serial",
+      "ranks": 1,
+      "threads": 1,
+      "rhs": "manufactured",
+      "flags": [],
+      "reference": "",
+      "formal_samples": 0,
+      "status": "supplementary recipe"
+    },
+    {
+      "id": "example_serial_3d128",
+      "kind": "3d",
+      "size": 128,
+      "solver": "serial",
+      "ranks": 1,
+      "threads": 1,
+      "rhs": "manufactured",
+      "flags": [],
+      "reference": "",
+      "formal_samples": 0,
+      "status": "supplementary recipe"
+    },
+    {
+      "id": "example_serial_thermal2_manufactured",
+      "kind": "thermal2",
+      "size": 0,
+      "solver": "serial",
+      "ranks": 1,
+      "threads": 1,
+      "rhs": "manufactured",
+      "flags": [],
+      "reference": "",
+      "formal_samples": 0,
+      "status": "supplementary recipe"
+    },
+    {
+      "id": "example_nvhpc_2d512",
+      "kind": "2d",
+      "size": 512,
+      "solver": "nvhpc",
+      "ranks": 1,
+      "threads": 1,
+      "rhs": "manufactured",
+      "flags": [],
+      "reference": "",
+      "formal_samples": 0,
+      "status": "supplementary recipe"
+    },
+    {
+      "id": "example_nvhpc_3d128",
+      "kind": "3d",
+      "size": 128,
+      "solver": "nvhpc",
+      "ranks": 1,
+      "threads": 1,
+      "rhs": "manufactured",
+      "flags": [],
+      "reference": "",
+      "formal_samples": 0,
+      "status": "supplementary recipe"
+    },
+    {
+      "id": "example_nvhpc_thermal2_manufactured",
+      "kind": "thermal2",
+      "size": 0,
+      "solver": "nvhpc",
+      "ranks": 1,
+      "threads": 1,
+      "rhs": "manufactured",
+      "flags": [],
+      "reference": "",
+      "formal_samples": 0,
+      "status": "supplementary recipe"
+    }
+  ],
+  "v1": [
+    {
+      "id": "hybrid_2d512_r2_t4_v1_profile",
+      "kind": "2d",
+      "size": 512,
+      "solver": "hybrid",
+      "ranks": 2,
+      "threads": 4,
+      "rhs": "manufactured",
+      "flags": [],
+      "reference": "results/v1/recorded/v1-profile/hybrid_2d512_r2_t4_v1_profile.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "hybrid_3d128_r2_t4_v1_profile",
+      "kind": "3d",
+      "size": 128,
+      "solver": "hybrid",
+      "ranks": 2,
+      "threads": 4,
+      "rhs": "manufactured",
+      "flags": [],
+      "reference": "results/v1/recorded/v1-profile/hybrid_3d128_r2_t4_v1_profile.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "example_serial_2d512",
+      "kind": "2d",
+      "size": 512,
+      "solver": "serial",
+      "ranks": 1,
+      "threads": 1,
+      "rhs": "manufactured",
+      "flags": [],
+      "reference": "",
+      "formal_samples": 0,
+      "status": "supplementary recipe"
+    },
+    {
+      "id": "example_serial_3d128",
+      "kind": "3d",
+      "size": 128,
+      "solver": "serial",
+      "ranks": 1,
+      "threads": 1,
+      "rhs": "manufactured",
+      "flags": [],
+      "reference": "",
+      "formal_samples": 0,
+      "status": "supplementary recipe"
+    },
+    {
+      "id": "example_serial_thermal2_manufactured",
+      "kind": "thermal2",
+      "size": 0,
+      "solver": "serial",
+      "ranks": 1,
+      "threads": 1,
+      "rhs": "manufactured",
+      "flags": [],
+      "reference": "",
+      "formal_samples": 0,
+      "status": "supplementary recipe"
+    },
+    {
+      "id": "example_nvhpc_2d512",
+      "kind": "2d",
+      "size": 512,
+      "solver": "nvhpc",
+      "ranks": 1,
+      "threads": 1,
+      "rhs": "manufactured",
+      "flags": [],
+      "reference": "",
+      "formal_samples": 0,
+      "status": "supplementary recipe"
+    },
+    {
+      "id": "example_nvhpc_3d128",
+      "kind": "3d",
+      "size": 128,
+      "solver": "nvhpc",
+      "ranks": 1,
+      "threads": 1,
+      "rhs": "manufactured",
+      "flags": [],
+      "reference": "",
+      "formal_samples": 0,
+      "status": "supplementary recipe"
+    },
+    {
+      "id": "example_nvhpc_thermal2_manufactured",
+      "kind": "thermal2",
+      "size": 0,
+      "solver": "nvhpc",
+      "ranks": 1,
+      "threads": 1,
+      "rhs": "manufactured",
+      "flags": [],
+      "reference": "",
+      "formal_samples": 0,
+      "status": "supplementary recipe"
+    }
+  ],
+  "v2": [
+    {
+      "id": "hybrid_2d512_r2_t4_v2_profile",
+      "kind": "2d",
+      "size": 512,
+      "solver": "hybrid",
+      "ranks": 2,
+      "threads": 4,
+      "rhs": "manufactured",
+      "flags": [],
+      "reference": "results/v2/recorded/v2-profile/hybrid_2d512_r2_t4_v2_profile.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "hybrid_3d128_r2_t4_v2_profile",
+      "kind": "3d",
+      "size": 128,
+      "solver": "hybrid",
+      "ranks": 2,
+      "threads": 4,
+      "rhs": "manufactured",
+      "flags": [],
+      "reference": "results/v2/recorded/v2-profile/hybrid_3d128_r2_t4_v2_profile.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    }
+  ],
+  "v3_1": [
+    {
+      "id": "hybrid_2d512_r2_t4_v3_1_profile",
+      "kind": "2d",
+      "size": 512,
+      "solver": "hybrid",
+      "ranks": 2,
+      "threads": 4,
+      "rhs": "manufactured",
+      "flags": [],
+      "reference": "results/v3_1/recorded/v3_1-profile/hybrid_2d512_r2_t4_v3_1_profile.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "hybrid_3d128_r2_t4_v3_1_profile",
+      "kind": "3d",
+      "size": 128,
+      "solver": "hybrid",
+      "ranks": 2,
+      "threads": 4,
+      "rhs": "manufactured",
+      "flags": [],
+      "reference": "results/v3_1/recorded/v3_1-profile/hybrid_3d128_r2_t4_v3_1_profile.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    }
+  ],
+  "v3_2": [
+    {
+      "id": "hybrid_2d512_r2_t4_v3_2_profile",
+      "kind": "2d",
+      "size": 512,
+      "solver": "hybrid",
+      "ranks": 2,
+      "threads": 4,
+      "rhs": "manufactured",
+      "flags": [],
+      "reference": "results/v3_2/recorded/v3_2-profile/hybrid_2d512_r2_t4_v3_2_profile.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "hybrid_3d128_r2_t4_v3_2_profile",
+      "kind": "3d",
+      "size": 128,
+      "solver": "hybrid",
+      "ranks": 2,
+      "threads": 4,
+      "rhs": "manufactured",
+      "flags": [],
+      "reference": "results/v3_2/recorded/v3_2-profile/hybrid_3d128_r2_t4_v3_2_profile.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    }
+  ],
+  "v3_3": [
+    {
+      "id": "hybrid_2d512_r2_t4_v3_3_profile",
+      "kind": "2d",
+      "size": 512,
+      "solver": "hybrid",
+      "ranks": 2,
+      "threads": 4,
+      "rhs": "manufactured",
+      "flags": [],
+      "reference": "results/v3_3/recorded/v3_3-profile/hybrid_2d512_r2_t4_v3_3_profile.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "hybrid_3d128_r2_t4_v3_3_profile",
+      "kind": "3d",
+      "size": 128,
+      "solver": "hybrid",
+      "ranks": 2,
+      "threads": 4,
+      "rhs": "manufactured",
+      "flags": [],
+      "reference": "results/v3_3/recorded/v3_3-profile/hybrid_3d128_r2_t4_v3_3_profile.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "hybrid_3d32_r2_t4_v3_3_profile",
+      "kind": "3d",
+      "size": 32,
+      "solver": "hybrid",
+      "ranks": 2,
+      "threads": 4,
+      "rhs": "manufactured",
+      "flags": [],
+      "reference": "results/v3_3/recorded/v3_3-profile/hybrid_3d32_r2_t4_v3_3_profile.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    }
+  ],
+  "v3_4": [
+    {
+      "id": "hybrid_2d512_r2_t4_v3_4_profile",
+      "kind": "2d",
+      "size": 512,
+      "solver": "hybrid",
+      "ranks": 2,
+      "threads": 4,
+      "rhs": "manufactured",
+      "flags": [],
+      "reference": "results/v3_4/recorded/v3_4-profile/hybrid_2d512_r2_t4_v3_4_profile.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "hybrid_3d128_r2_t4_v3_4_profile",
+      "kind": "3d",
+      "size": 128,
+      "solver": "hybrid",
+      "ranks": 2,
+      "threads": 4,
+      "rhs": "manufactured",
+      "flags": [],
+      "reference": "results/v3_4/recorded/v3_4-profile/hybrid_3d128_r2_t4_v3_4_profile.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    }
+  ],
+  "v4": [
+    {
+      "id": "hybrid_2d512_r2_t4_v4_cg",
+      "kind": "2d",
+      "size": 512,
+      "solver": "hybrid",
+      "ranks": 2,
+      "threads": 4,
+      "rhs": "manufactured",
+      "flags": [
+        "--preconditioner",
+        "none"
+      ],
+      "reference": "results/v4/recorded/v4-profile/hybrid_2d512_r2_t4_v4_cg.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "hybrid_2d512_r2_t4_v4_pcg",
+      "kind": "2d",
+      "size": 512,
+      "solver": "hybrid",
+      "ranks": 2,
+      "threads": 4,
+      "rhs": "manufactured",
+      "flags": [
+        "--preconditioner",
+        "block-sgs"
+      ],
+      "reference": "results/v4/recorded/v4-profile/hybrid_2d512_r2_t4_v4_pcg.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "hybrid_3d128_r2_t4_v4_cg",
+      "kind": "3d",
+      "size": 128,
+      "solver": "hybrid",
+      "ranks": 2,
+      "threads": 4,
+      "rhs": "manufactured",
+      "flags": [
+        "--preconditioner",
+        "none"
+      ],
+      "reference": "results/v4/recorded/v4-profile/hybrid_3d128_r2_t4_v4_cg.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "hybrid_3d128_r2_t4_v4_pcg",
+      "kind": "3d",
+      "size": 128,
+      "solver": "hybrid",
+      "ranks": 2,
+      "threads": 4,
+      "rhs": "manufactured",
+      "flags": [
+        "--preconditioner",
+        "block-sgs"
+      ],
+      "reference": "results/v4/recorded/v4-profile/hybrid_3d128_r2_t4_v4_pcg.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "hybrid_3d256_r2_t4_v4_cg",
+      "kind": "3d",
+      "size": 256,
+      "solver": "hybrid",
+      "ranks": 2,
+      "threads": 4,
+      "rhs": "manufactured",
+      "flags": [
+        "--preconditioner",
+        "none"
+      ],
+      "reference": "results/v4/recorded/v4-profile/hybrid_3d256_r2_t4_v4_cg.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "hybrid_3d256_r2_t4_v4_pcg",
+      "kind": "3d",
+      "size": 256,
+      "solver": "hybrid",
+      "ranks": 2,
+      "threads": 4,
+      "rhs": "manufactured",
+      "flags": [
+        "--preconditioner",
+        "block-sgs"
+      ],
+      "reference": "results/v4/recorded/v4-profile/hybrid_3d256_r2_t4_v4_pcg.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "hybrid_thermal2_real_r2_t4_v4_cg",
+      "kind": "thermal2",
+      "size": 0,
+      "solver": "hybrid",
+      "ranks": 2,
+      "threads": 4,
+      "rhs": "file",
+      "flags": [
+        "--preconditioner",
+        "none"
+      ],
+      "reference": "results/v4/recorded/v4-profile/hybrid_thermal2_real_r2_t4_v4_cg.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "hybrid_thermal2_real_r2_t4_v4_pcg",
+      "kind": "thermal2",
+      "size": 0,
+      "solver": "hybrid",
+      "ranks": 2,
+      "threads": 4,
+      "rhs": "file",
+      "flags": [
+        "--preconditioner",
+        "block-sgs"
+      ],
+      "reference": "results/v4/recorded/v4-profile/hybrid_thermal2_real_r2_t4_v4_pcg.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    }
+  ],
+  "v5": [
+    {
+      "id": "poisson_2d16_cg_contiguous",
+      "kind": "2d",
+      "size": 16,
+      "solver": "hybrid",
+      "ranks": 2,
+      "threads": 4,
+      "rhs": "manufactured",
+      "flags": [
+        "--preconditioner",
+        "none",
+        "--block-partition",
+        "contiguous"
+      ],
+      "reference": "",
+      "formal_samples": 0,
+      "status": "validation recipe"
+    },
+    {
+      "id": "poisson_2d16_pcg_contiguous",
+      "kind": "2d",
+      "size": 16,
+      "solver": "hybrid",
+      "ranks": 2,
+      "threads": 4,
+      "rhs": "manufactured",
+      "flags": [
+        "--preconditioner",
+        "block-sgs",
+        "--block-partition",
+        "contiguous"
+      ],
+      "reference": "",
+      "formal_samples": 0,
+      "status": "validation recipe"
+    },
+    {
+      "id": "poisson_2d16_pcg_graph",
+      "kind": "2d",
+      "size": 16,
+      "solver": "hybrid",
+      "ranks": 2,
+      "threads": 4,
+      "rhs": "manufactured",
+      "flags": [
+        "--preconditioner",
+        "block-sgs",
+        "--block-partition",
+        "graph"
+      ],
+      "reference": "",
+      "formal_samples": 0,
+      "status": "validation recipe"
+    },
+    {
+      "id": "thermal2_real_cg_contiguous",
+      "kind": "thermal2",
+      "size": 0,
+      "solver": "hybrid",
+      "ranks": 2,
+      "threads": 4,
+      "rhs": "file",
+      "flags": [
+        "--preconditioner",
+        "none",
+        "--block-partition",
+        "contiguous"
+      ],
+      "reference": "",
+      "formal_samples": 0,
+      "status": "validation recipe"
+    },
+    {
+      "id": "thermal2_real_pcg_contiguous",
+      "kind": "thermal2",
+      "size": 0,
+      "solver": "hybrid",
+      "ranks": 2,
+      "threads": 4,
+      "rhs": "file",
+      "flags": [
+        "--preconditioner",
+        "block-sgs",
+        "--block-partition",
+        "contiguous"
+      ],
+      "reference": "",
+      "formal_samples": 0,
+      "status": "validation recipe"
+    },
+    {
+      "id": "thermal2_real_pcg_graph",
+      "kind": "thermal2",
+      "size": 0,
+      "solver": "hybrid",
+      "ranks": 2,
+      "threads": 4,
+      "rhs": "file",
+      "flags": [
+        "--preconditioner",
+        "block-sgs",
+        "--block-partition",
+        "graph"
+      ],
+      "reference": "",
+      "formal_samples": 0,
+      "status": "validation recipe"
+    }
+  ],
+  "v5_1": [
+    {
+      "id": "thermal2_cg_graph",
+      "kind": "thermal2",
+      "size": 0,
+      "solver": "hybrid",
+      "ranks": 2,
+      "threads": 4,
+      "rhs": "file",
+      "flags": [
+        "--preconditioner",
+        "none",
+        "--matrix-partition",
+        "graph"
+      ],
+      "reference": "results/v5_1/recorded/v5_1-profile/thermal2_cg_graph.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "thermal2_cg_graph_contrast",
+      "kind": "thermal2",
+      "size": 0,
+      "solver": "hybrid",
+      "ranks": 2,
+      "threads": 4,
+      "rhs": "file",
+      "flags": [
+        "--preconditioner",
+        "none",
+        "--matrix-partition",
+        "contiguous"
+      ],
+      "reference": "results/v5_1/recorded/v5_1-profile/thermal2_cg_graph_contrast.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "thermal2_pcg_graph",
+      "kind": "thermal2",
+      "size": 0,
+      "solver": "hybrid",
+      "ranks": 2,
+      "threads": 4,
+      "rhs": "file",
+      "flags": [
+        "--preconditioner",
+        "block-sgs",
+        "--block-partition",
+        "contiguous",
+        "--matrix-partition",
+        "graph"
+      ],
+      "reference": "results/v5_1/recorded/v5_1-profile/thermal2_pcg_graph.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "thermal2_pcg_graph_contrast",
+      "kind": "thermal2",
+      "size": 0,
+      "solver": "hybrid",
+      "ranks": 2,
+      "threads": 4,
+      "rhs": "file",
+      "flags": [
+        "--preconditioner",
+        "block-sgs",
+        "--block-partition",
+        "contiguous",
+        "--matrix-partition",
+        "contiguous"
+      ],
+      "reference": "results/v5_1/recorded/v5_1-profile/thermal2_pcg_graph_contrast.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    }
+  ],
+  "g1": [
+    {
+      "id": "poisson_2d512_cpu",
+      "kind": "2d",
+      "size": 512,
+      "solver": "cpu",
+      "ranks": 1,
+      "threads": 8,
+      "rhs": "manufactured",
+      "flags": [
+        "--backend",
+        "cpu"
+      ],
+      "reference": "results/g1/recorded/g1/poisson_2d512_cpu.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "poisson_2d512_gpu",
+      "kind": "2d",
+      "size": 512,
+      "solver": "gpu",
+      "ranks": 1,
+      "threads": 8,
+      "rhs": "manufactured",
+      "flags": [
+        "--backend",
+        "gpu"
+      ],
+      "reference": "results/g1/recorded/g1/poisson_2d512_gpu.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "poisson_3d128_cpu",
+      "kind": "3d",
+      "size": 128,
+      "solver": "cpu",
+      "ranks": 1,
+      "threads": 8,
+      "rhs": "manufactured",
+      "flags": [
+        "--backend",
+        "cpu"
+      ],
+      "reference": "results/g1/recorded/g1/poisson_3d128_cpu.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "poisson_3d128_gpu",
+      "kind": "3d",
+      "size": 128,
+      "solver": "gpu",
+      "ranks": 1,
+      "threads": 8,
+      "rhs": "manufactured",
+      "flags": [
+        "--backend",
+        "gpu"
+      ],
+      "reference": "results/g1/recorded/g1/poisson_3d128_gpu.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "poisson_3d256_cpu",
+      "kind": "3d",
+      "size": 256,
+      "solver": "cpu",
+      "ranks": 1,
+      "threads": 8,
+      "rhs": "manufactured",
+      "flags": [
+        "--backend",
+        "cpu"
+      ],
+      "reference": "results/g1/recorded/g1/poisson_3d256_cpu.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "poisson_3d256_gpu",
+      "kind": "3d",
+      "size": 256,
+      "solver": "gpu",
+      "ranks": 1,
+      "threads": 8,
+      "rhs": "manufactured",
+      "flags": [
+        "--backend",
+        "gpu"
+      ],
+      "reference": "results/g1/recorded/g1/poisson_3d256_gpu.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "thermal2_real_cpu",
+      "kind": "thermal2",
+      "size": 0,
+      "solver": "cpu",
+      "ranks": 1,
+      "threads": 8,
+      "rhs": "file",
+      "flags": [
+        "--backend",
+        "cpu"
+      ],
+      "reference": "results/g1/recorded/g1/thermal2_real_cpu.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "thermal2_real_gpu",
+      "kind": "thermal2",
+      "size": 0,
+      "solver": "gpu",
+      "ranks": 1,
+      "threads": 8,
+      "rhs": "file",
+      "flags": [
+        "--backend",
+        "gpu"
+      ],
+      "reference": "results/g1/recorded/g1/thermal2_real_gpu.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    }
+  ],
+  "g2": [
+    {
+      "id": "poisson_2d512_gpu_both",
+      "kind": "2d",
+      "size": 512,
+      "solver": "gpu",
+      "ranks": 1,
+      "threads": 8,
+      "rhs": "manufactured",
+      "flags": [
+        "--backend",
+        "gpu",
+        "--gpu-fusion",
+        "both"
+      ],
+      "reference": "results/g2/recorded/g2/poisson_2d512_gpu_both.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "poisson_2d512_gpu_none",
+      "kind": "2d",
+      "size": 512,
+      "solver": "gpu",
+      "ranks": 1,
+      "threads": 8,
+      "rhs": "manufactured",
+      "flags": [
+        "--backend",
+        "gpu",
+        "--gpu-fusion",
+        "none"
+      ],
+      "reference": "results/g2/recorded/g2/poisson_2d512_gpu_none.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "poisson_3d128_gpu_both",
+      "kind": "3d",
+      "size": 128,
+      "solver": "gpu",
+      "ranks": 1,
+      "threads": 8,
+      "rhs": "manufactured",
+      "flags": [
+        "--backend",
+        "gpu",
+        "--gpu-fusion",
+        "both"
+      ],
+      "reference": "results/g2/recorded/g2/poisson_3d128_gpu_both.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "poisson_3d128_gpu_none",
+      "kind": "3d",
+      "size": 128,
+      "solver": "gpu",
+      "ranks": 1,
+      "threads": 8,
+      "rhs": "manufactured",
+      "flags": [
+        "--backend",
+        "gpu",
+        "--gpu-fusion",
+        "none"
+      ],
+      "reference": "results/g2/recorded/g2/poisson_3d128_gpu_none.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "poisson_3d256_gpu_both",
+      "kind": "3d",
+      "size": 256,
+      "solver": "gpu",
+      "ranks": 1,
+      "threads": 8,
+      "rhs": "manufactured",
+      "flags": [
+        "--backend",
+        "gpu",
+        "--gpu-fusion",
+        "both"
+      ],
+      "reference": "results/g2/recorded/g2/poisson_3d256_gpu_both.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "poisson_3d256_gpu_none",
+      "kind": "3d",
+      "size": 256,
+      "solver": "gpu",
+      "ranks": 1,
+      "threads": 8,
+      "rhs": "manufactured",
+      "flags": [
+        "--backend",
+        "gpu",
+        "--gpu-fusion",
+        "none"
+      ],
+      "reference": "results/g2/recorded/g2/poisson_3d256_gpu_none.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "poisson_3d512_gpu_both",
+      "kind": "3d",
+      "size": 512,
+      "solver": "gpu",
+      "ranks": 1,
+      "threads": 8,
+      "rhs": "manufactured",
+      "flags": [
+        "--backend",
+        "gpu",
+        "--gpu-fusion",
+        "both"
+      ],
+      "reference": "results/g2/recorded/g2/poisson_3d512_gpu_both.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "poisson_3d512_gpu_none",
+      "kind": "3d",
+      "size": 512,
+      "solver": "gpu",
+      "ranks": 1,
+      "threads": 8,
+      "rhs": "manufactured",
+      "flags": [
+        "--backend",
+        "gpu",
+        "--gpu-fusion",
+        "none"
+      ],
+      "reference": "results/g2/recorded/g2/poisson_3d512_gpu_none.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "thermal2_real_gpu_both",
+      "kind": "thermal2",
+      "size": 0,
+      "solver": "gpu",
+      "ranks": 1,
+      "threads": 8,
+      "rhs": "file",
+      "flags": [
+        "--backend",
+        "gpu",
+        "--gpu-fusion",
+        "both"
+      ],
+      "reference": "results/g2/recorded/g2/thermal2_real_gpu_both.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "thermal2_real_gpu_none",
+      "kind": "thermal2",
+      "size": 0,
+      "solver": "gpu",
+      "ranks": 1,
+      "threads": 8,
+      "rhs": "file",
+      "flags": [
+        "--backend",
+        "gpu",
+        "--gpu-fusion",
+        "none"
+      ],
+      "reference": "results/g2/recorded/g2/thermal2_real_gpu_none.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    }
+  ],
+  "g3": [
+    {
+      "id": "poisson_2d128_gpu_cusparse_cacheon",
+      "kind": "2d",
+      "size": 128,
+      "solver": "gpu",
+      "ranks": 1,
+      "threads": 8,
+      "rhs": "manufactured",
+      "flags": [
+        "--backend",
+        "gpu",
+        "--spmv-backend",
+        "cusparse",
+        "--p-cache",
+        "on"
+      ],
+      "reference": "results/g3/recorded/g3/poisson_2d128_gpu_cusparse_cacheon.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "poisson_2d128_gpu_grouped_r4_cacheon",
+      "kind": "2d",
+      "size": 128,
+      "solver": "gpu",
+      "ranks": 1,
+      "threads": 8,
+      "rhs": "manufactured",
+      "flags": [
+        "--backend",
+        "gpu",
+        "--spmv-backend",
+        "grouped",
+        "--p-cache",
+        "on",
+        "--threads-per-row",
+        "4"
+      ],
+      "reference": "results/g3/recorded/g3/poisson_2d128_gpu_grouped_r4_cacheon.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "poisson_2d128_gpu_grouped_r8_cacheoff",
+      "kind": "2d",
+      "size": 128,
+      "solver": "gpu",
+      "ranks": 1,
+      "threads": 8,
+      "rhs": "manufactured",
+      "flags": [
+        "--backend",
+        "gpu",
+        "--spmv-backend",
+        "grouped",
+        "--p-cache",
+        "off",
+        "--threads-per-row",
+        "8"
+      ],
+      "reference": "results/g3/recorded/g3/poisson_2d128_gpu_grouped_r8_cacheoff.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "poisson_2d128_gpu_grouped_r8_cacheon",
+      "kind": "2d",
+      "size": 128,
+      "solver": "gpu",
+      "ranks": 1,
+      "threads": 8,
+      "rhs": "manufactured",
+      "flags": [
+        "--backend",
+        "gpu",
+        "--spmv-backend",
+        "grouped",
+        "--p-cache",
+        "on",
+        "--threads-per-row",
+        "8"
+      ],
+      "reference": "results/g3/recorded/g3/poisson_2d128_gpu_grouped_r8_cacheon.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "poisson_2d512_gpu_cusparse_cacheoff",
+      "kind": "2d",
+      "size": 512,
+      "solver": "gpu",
+      "ranks": 1,
+      "threads": 8,
+      "rhs": "manufactured",
+      "flags": [
+        "--backend",
+        "gpu",
+        "--spmv-backend",
+        "cusparse",
+        "--p-cache",
+        "off"
+      ],
+      "reference": "results/g3/recorded/g3/poisson_2d512_gpu_cusparse_cacheoff.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "poisson_2d512_gpu_grouped_r4_cacheoff",
+      "kind": "2d",
+      "size": 512,
+      "solver": "gpu",
+      "ranks": 1,
+      "threads": 8,
+      "rhs": "manufactured",
+      "flags": [
+        "--backend",
+        "gpu",
+        "--spmv-backend",
+        "grouped",
+        "--p-cache",
+        "off",
+        "--threads-per-row",
+        "4"
+      ],
+      "reference": "results/g3/recorded/g3/poisson_2d512_gpu_grouped_r4_cacheoff.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "poisson_3d128_gpu_cusparse_cacheoff",
+      "kind": "3d",
+      "size": 128,
+      "solver": "gpu",
+      "ranks": 1,
+      "threads": 8,
+      "rhs": "manufactured",
+      "flags": [
+        "--backend",
+        "gpu",
+        "--spmv-backend",
+        "cusparse",
+        "--p-cache",
+        "off"
+      ],
+      "reference": "results/g3/recorded/g3/poisson_3d128_gpu_cusparse_cacheoff.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "poisson_3d128_gpu_cusparse_cacheon",
+      "kind": "3d",
+      "size": 128,
+      "solver": "gpu",
+      "ranks": 1,
+      "threads": 8,
+      "rhs": "manufactured",
+      "flags": [
+        "--backend",
+        "gpu",
+        "--spmv-backend",
+        "cusparse",
+        "--p-cache",
+        "on"
+      ],
+      "reference": "results/g3/recorded/g3/poisson_3d128_gpu_cusparse_cacheon.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "poisson_3d128_gpu_grouped_r4_cacheoff",
+      "kind": "3d",
+      "size": 128,
+      "solver": "gpu",
+      "ranks": 1,
+      "threads": 8,
+      "rhs": "manufactured",
+      "flags": [
+        "--backend",
+        "gpu",
+        "--spmv-backend",
+        "grouped",
+        "--p-cache",
+        "off",
+        "--threads-per-row",
+        "4"
+      ],
+      "reference": "results/g3/recorded/g3/poisson_3d128_gpu_grouped_r4_cacheoff.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "poisson_3d128_gpu_grouped_r4_cacheon",
+      "kind": "3d",
+      "size": 128,
+      "solver": "gpu",
+      "ranks": 1,
+      "threads": 8,
+      "rhs": "manufactured",
+      "flags": [
+        "--backend",
+        "gpu",
+        "--spmv-backend",
+        "grouped",
+        "--p-cache",
+        "on",
+        "--threads-per-row",
+        "4"
+      ],
+      "reference": "results/g3/recorded/g3/poisson_3d128_gpu_grouped_r4_cacheon.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "poisson_3d128_gpu_grouped_r8_cacheoff",
+      "kind": "3d",
+      "size": 128,
+      "solver": "gpu",
+      "ranks": 1,
+      "threads": 8,
+      "rhs": "manufactured",
+      "flags": [
+        "--backend",
+        "gpu",
+        "--spmv-backend",
+        "grouped",
+        "--p-cache",
+        "off",
+        "--threads-per-row",
+        "8"
+      ],
+      "reference": "results/g3/recorded/g3/poisson_3d128_gpu_grouped_r8_cacheoff.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "poisson_3d128_gpu_grouped_r8_cacheon",
+      "kind": "3d",
+      "size": 128,
+      "solver": "gpu",
+      "ranks": 1,
+      "threads": 8,
+      "rhs": "manufactured",
+      "flags": [
+        "--backend",
+        "gpu",
+        "--spmv-backend",
+        "grouped",
+        "--p-cache",
+        "on",
+        "--threads-per-row",
+        "8"
+      ],
+      "reference": "results/g3/recorded/g3/poisson_3d128_gpu_grouped_r8_cacheon.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "poisson_3d256_gpu_cusparse_cacheoff",
+      "kind": "3d",
+      "size": 256,
+      "solver": "gpu",
+      "ranks": 1,
+      "threads": 8,
+      "rhs": "manufactured",
+      "flags": [
+        "--backend",
+        "gpu",
+        "--spmv-backend",
+        "cusparse",
+        "--p-cache",
+        "off"
+      ],
+      "reference": "results/g3/recorded/g3/poisson_3d256_gpu_cusparse_cacheoff.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "poisson_3d256_gpu_grouped_r4_cacheoff",
+      "kind": "3d",
+      "size": 256,
+      "solver": "gpu",
+      "ranks": 1,
+      "threads": 8,
+      "rhs": "manufactured",
+      "flags": [
+        "--backend",
+        "gpu",
+        "--spmv-backend",
+        "grouped",
+        "--p-cache",
+        "off",
+        "--threads-per-row",
+        "4"
+      ],
+      "reference": "results/g3/recorded/g3/poisson_3d256_gpu_grouped_r4_cacheoff.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "poisson_3d256_gpu_grouped_r8_cacheoff",
+      "kind": "3d",
+      "size": 256,
+      "solver": "gpu",
+      "ranks": 1,
+      "threads": 8,
+      "rhs": "manufactured",
+      "flags": [
+        "--backend",
+        "gpu",
+        "--spmv-backend",
+        "grouped",
+        "--p-cache",
+        "off",
+        "--threads-per-row",
+        "8"
+      ],
+      "reference": "results/g3/recorded/g3/poisson_3d256_gpu_grouped_r8_cacheoff.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "thermal2_real_gpu_grouped_cusparse_cacheoff",
+      "kind": "thermal2",
+      "size": 0,
+      "solver": "gpu",
+      "ranks": 1,
+      "threads": 8,
+      "rhs": "file",
+      "flags": [
+        "--backend",
+        "gpu",
+        "--spmv-backend",
+        "cusparse",
+        "--p-cache",
+        "off"
+      ],
+      "reference": "results/g3/recorded/g3/thermal2_real_gpu_grouped_cusparse_cacheoff.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "thermal2_real_gpu_grouped_cusparse_cacheon",
+      "kind": "thermal2",
+      "size": 0,
+      "solver": "gpu",
+      "ranks": 1,
+      "threads": 8,
+      "rhs": "file",
+      "flags": [
+        "--backend",
+        "gpu",
+        "--spmv-backend",
+        "cusparse",
+        "--p-cache",
+        "on"
+      ],
+      "reference": "results/g3/recorded/g3/thermal2_real_gpu_grouped_cusparse_cacheon.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "thermal2_real_gpu_grouped_r16_cacheoff",
+      "kind": "thermal2",
+      "size": 0,
+      "solver": "gpu",
+      "ranks": 1,
+      "threads": 8,
+      "rhs": "file",
+      "flags": [
+        "--backend",
+        "gpu",
+        "--spmv-backend",
+        "grouped",
+        "--p-cache",
+        "off",
+        "--threads-per-row",
+        "16"
+      ],
+      "reference": "results/g3/recorded/g3/thermal2_real_gpu_grouped_r16_cacheoff.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "thermal2_real_gpu_grouped_r16_cacheon",
+      "kind": "thermal2",
+      "size": 0,
+      "solver": "gpu",
+      "ranks": 1,
+      "threads": 8,
+      "rhs": "file",
+      "flags": [
+        "--backend",
+        "gpu",
+        "--spmv-backend",
+        "grouped",
+        "--p-cache",
+        "on",
+        "--threads-per-row",
+        "16"
+      ],
+      "reference": "results/g3/recorded/g3/thermal2_real_gpu_grouped_r16_cacheon.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "thermal2_real_gpu_grouped_r4_cacheoff",
+      "kind": "thermal2",
+      "size": 0,
+      "solver": "gpu",
+      "ranks": 1,
+      "threads": 8,
+      "rhs": "file",
+      "flags": [
+        "--backend",
+        "gpu",
+        "--spmv-backend",
+        "grouped",
+        "--p-cache",
+        "off",
+        "--threads-per-row",
+        "4"
+      ],
+      "reference": "results/g3/recorded/g3/thermal2_real_gpu_grouped_r4_cacheoff.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "thermal2_real_gpu_grouped_r4_cacheon",
+      "kind": "thermal2",
+      "size": 0,
+      "solver": "gpu",
+      "ranks": 1,
+      "threads": 8,
+      "rhs": "file",
+      "flags": [
+        "--backend",
+        "gpu",
+        "--spmv-backend",
+        "grouped",
+        "--p-cache",
+        "on",
+        "--threads-per-row",
+        "4"
+      ],
+      "reference": "results/g3/recorded/g3/thermal2_real_gpu_grouped_r4_cacheon.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "thermal2_real_gpu_grouped_r8_cacheoff",
+      "kind": "thermal2",
+      "size": 0,
+      "solver": "gpu",
+      "ranks": 1,
+      "threads": 8,
+      "rhs": "file",
+      "flags": [
+        "--backend",
+        "gpu",
+        "--spmv-backend",
+        "grouped",
+        "--p-cache",
+        "off",
+        "--threads-per-row",
+        "8"
+      ],
+      "reference": "results/g3/recorded/g3/thermal2_real_gpu_grouped_r8_cacheoff.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    },
+    {
+      "id": "thermal2_real_gpu_grouped_r8_cacheon",
+      "kind": "thermal2",
+      "size": 0,
+      "solver": "gpu",
+      "ranks": 1,
+      "threads": 8,
+      "rhs": "file",
+      "flags": [
+        "--backend",
+        "gpu",
+        "--spmv-backend",
+        "grouped",
+        "--p-cache",
+        "on",
+        "--threads-per-row",
+        "8"
+      ],
+      "reference": "results/g3/recorded/g3/thermal2_real_gpu_grouped_r8_cacheon.csv",
+      "formal_samples": 10,
+      "status": "recorded"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+LLVM 17.0.3 clang-tidy frontend: exit code 0, no diagnostics.
+Syntax/semantic checking only; no executable produced.
+The command script uses workspace-relative paths; run from the original workspace or adapt paths.

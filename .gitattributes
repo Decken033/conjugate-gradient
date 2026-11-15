@@ -14,3 +14,8 @@ docs/task_b/evidence/scripts/*.pbs -text -whitespace
 docs/archive/vanda/* -text -whitespace
 docs/archive/task_c_handoff/** -text -whitespace
 docs/archive/root_README_3a5afde.md -text -whitespace
+
+# Task C is a byte-verified reproduction snapshot. Preserve source/data/evidence
+# bytes, including the supplied line endings on every platform.
+task_c/** -text -whitespace
+task_c/data/thermal2/thermal2.mtx.gz -text -diff

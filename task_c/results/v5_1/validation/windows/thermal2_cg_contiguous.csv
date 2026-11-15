@@ -1,0 +1,2 @@
+solver,matrix_name,n,nnz,ranks,threads,run_index,iterations,converged,solve_seconds,true_relative_residual,relative_solution_error,schedule,chunk_size,preconditioner,blocks_per_rank,rhs_mode,reference_solution_available,block_partition,matrix_partition,matrix_setup_seconds
+hybrid,thermal2,1228045,8580313,2,4,1,4616,1,132.35150379998959,9.9863623010448091e-09,,static,0,none,0,file,0,none,contiguous,0.13138230000913609

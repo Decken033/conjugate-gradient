@@ -1,0 +1,23 @@
+Start testing: Nov 14 15:28 中国标准时间
+----------------------------------------------------------
+5/5 Testing: test_hybrid_graph
+5/5 Test: test_hybrid_graph
+Command: "C:/Program Files/Microsoft MPI/Bin/mpiexec.exe" "-n" "2" "C:/Users/20206/Documents/Codex/2026-11-13/new-chat/work/v5-relocation-build/Release/test_hybrid_graph.exe"
+Directory: C:/Users/20206/Documents/Codex/2026-11-13/new-chat/work/v5-relocation-build
+"test_hybrid_graph" start time: Nov 14 15:28 中国标准时间
+Output:
+----------------------------------------------------------
+Graph PCG type=0 k=32 residual=7.09289e-10
+Rank 0 preconditioner setup: Graph SGS: positive diagonal required
+Graph PCG type=1 k=22 residual=9.54223e-10
+Graph PCG type=2 k=9 residual=3.58082e-10
+All graph SGS/METIS/reference/PCG tests passed
+<end of output>
+Test time =   0.78 sec
+----------------------------------------------------------
+Test Passed.
+"test_hybrid_graph" end time: Nov 14 15:29 中国标准时间
+"test_hybrid_graph" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Nov 14 15:29 中国标准时间

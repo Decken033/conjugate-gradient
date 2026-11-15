@@ -1,0 +1,376 @@
+适用于 .NET Framework MSBuild 版本 17.9.5+33de0b227
+
+  Checking File Globs
+  1>Checking Build System
+  Building Custom Rule C:/Users/20206/Documents/Codex/2026-11-13/new-chat/work/v5_hybrid_pcg_graph_sgs/CMakeLists.txt
+  b64.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_gklib.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/gklib/src/b64.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  blas.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_gklib.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/gklib/src/blas.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  cache.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_gklib.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/gklib/src/cache.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  csr.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_gklib.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/gklib/src/csr.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  error.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_gklib.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/gklib/src/error.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  evaluate.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_gklib.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/gklib/src/evaluate.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  fkvkselect.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_gklib.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/gklib/src/fkvkselect.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  fs.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_gklib.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/gklib/src/fs.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  getopt.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_gklib.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/gklib/src/getopt.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  gk_util.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_gklib.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/gklib/src/gk_util.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  gkregex.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_gklib.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/gklib/src/gkregex.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\src\gkregex.c(5092,74): warning C4312: “类型强制转换”: 从“long”转换到更大的“void *” [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_gklib.vcxproj]
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\src\gkregex.c(6304,31): warning C4311: “类型强制转换”: 从“void *”到“long”的指针截断 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_gklib.vcxproj]
+  graph.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_gklib.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/gklib/src/graph.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  htable.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_gklib.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/gklib/src/htable.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  io.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_gklib.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/gklib/src/io.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  itemsets.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_gklib.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/gklib/src/itemsets.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  mcore.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_gklib.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/gklib/src/mcore.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  memory.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_gklib.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/gklib/src/memory.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  pqueue.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_gklib.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/gklib/src/pqueue.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  random.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_gklib.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/gklib/src/random.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  rw.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_gklib.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/gklib/src/rw.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  正在生成代码...
+  正在编译...
+  seq.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_gklib.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/gklib/src/seq.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  sort.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_gklib.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/gklib/src/sort.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  string.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_gklib.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/gklib/src/string.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  timers.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_gklib.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/gklib/src/timers.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  tokenizer.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_gklib.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/gklib/src/tokenizer.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  正在生成代码...
+  cg_gklib.vcxproj -> C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\Release\cg_gklib.lib
+  Building Custom Rule C:/Users/20206/Documents/Codex/2026-11-13/new-chat/work/v5_hybrid_pcg_graph_sgs/CMakeLists.txt
+  auxapi.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_metis.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/metis/libmetis/auxapi.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  balance.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_metis.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/metis/libmetis/balance.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  bucketsort.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_metis.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/metis/libmetis/bucketsort.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  checkgraph.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_metis.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/metis/libmetis/checkgraph.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  coarsen.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_metis.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/metis/libmetis/coarsen.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  compress.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_metis.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/metis/libmetis/compress.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  contig.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_metis.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/metis/libmetis/contig.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  debug.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_metis.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/metis/libmetis/debug.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  fm.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_metis.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/metis/libmetis/fm.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  fortran.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_metis.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/metis/libmetis/fortran.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  frename.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_metis.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/metis/libmetis/frename.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  gklib.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_metis.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/metis/libmetis/gklib.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  graph.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_metis.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/metis/libmetis/graph.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  initpart.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_metis.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/metis/libmetis/initpart.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  kmetis.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_metis.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/metis/libmetis/kmetis.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  kwayfm.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_metis.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/metis/libmetis/kwayfm.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  kwayrefine.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_metis.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/metis/libmetis/kwayrefine.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  mcutil.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_metis.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/metis/libmetis/mcutil.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  mesh.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_metis.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/metis/libmetis/mesh.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  meshpart.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_metis.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/metis/libmetis/meshpart.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  正在生成代码...
+  正在编译...
+  minconn.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_metis.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/metis/libmetis/minconn.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  mincover.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_metis.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/metis/libmetis/mincover.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  mmd.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_metis.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/metis/libmetis/mmd.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  ometis.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_metis.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/metis/libmetis/ometis.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  options.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_metis.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/metis/libmetis/options.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  parmetis.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_metis.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/metis/libmetis/parmetis.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  pmetis.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_metis.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/metis/libmetis/pmetis.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  refine.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_metis.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/metis/libmetis/refine.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  separator.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_metis.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/metis/libmetis/separator.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  sfm.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_metis.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/metis/libmetis/sfm.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  srefine.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_metis.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/metis/libmetis/srefine.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  stat.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_metis.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/metis/libmetis/stat.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  timing.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_metis.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/metis/libmetis/timing.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  util.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_metis.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/metis/libmetis/util.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  wspace.c
+C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1): warning C4005: “__MSC__”: 宏重定义 [C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\cg_metis.vcxproj]
+  (编译源文件“../v5_hybrid_pcg_graph_sgs/third_party/metis/libmetis/wspace.c”)
+  C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5_hybrid_pcg_graph_sgs\third_party\gklib\include\GKlib.h(16,1):
+  之前在命令行上声明的“__MSC__”
+  
+  正在生成代码...
+  cg_metis.vcxproj -> C:\Users\20206\Documents\Codex\2026-11-13\new-chat\work\v5-validation-build\Release\cg_metis.lib

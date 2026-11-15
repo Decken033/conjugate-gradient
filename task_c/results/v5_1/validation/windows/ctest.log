@@ -1,0 +1,129 @@
+Start testing: Nov 14 15:50 中国标准时间
+----------------------------------------------------------
+1/6 Testing: test_hybrid_halo
+1/6 Test: test_hybrid_halo
+Command: "C:/Program Files/Microsoft MPI/Bin/mpiexec.exe" "-n" "2" "C:/Users/20206/Documents/Codex/2026-11-13/new-chat/work/v5_1-validation-build/Release/test_hybrid_halo.exe"
+Directory: C:/Users/20206/Documents/Codex/2026-11-13/new-chat/work/v5_1-validation-build
+"test_hybrid_halo" start time: Nov 14 15:50 中国标准时间
+Output:
+----------------------------------------------------------
+PASS 2D Poisson, all schedules
+PASS 3D Poisson
+PASS unequal partition, asymmetric/deduplicated halo
+PASS empty halos
+PASS zero local rows on one rank
+PASS 512x512 halo payload = 512 doubles per rank
+PASS mapped index width = 32 bits; storage = 2617344 bytes/rank
+<end of output>
+Test time =   0.19 sec
+----------------------------------------------------------
+Test Passed.
+"test_hybrid_halo" end time: Nov 14 15:50 中国标准时间
+"test_hybrid_halo" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/6 Testing: test_hybrid_cg
+2/6 Test: test_hybrid_cg
+Command: "C:/Program Files/Microsoft MPI/Bin/mpiexec.exe" "-n" "2" "C:/Users/20206/Documents/Codex/2026-11-13/new-chat/work/v5_1-validation-build/Release/test_hybrid_cg.exe"
+Directory: C:/Users/20206/Documents/Codex/2026-11-13/new-chat/work/v5_1-validation-build
+"test_hybrid_cg" start time: Nov 14 15:50 中国标准时间
+Output:
+----------------------------------------------------------
+Hybrid CG passed: ranks=2 threads/rank=4 iterations=29 residual=6.53759e-09 solution_error=9.97462e-10
+All Hybrid CG tests passed!
+<end of output>
+Test time =   0.09 sec
+----------------------------------------------------------
+Test Passed.
+"test_hybrid_cg" end time: Nov 14 15:50 中国标准时间
+"test_hybrid_cg" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/6 Testing: test_hybrid_fused
+3/6 Test: test_hybrid_fused
+Command: "C:/Program Files/Microsoft MPI/Bin/mpiexec.exe" "-n" "2" "C:/Users/20206/Documents/Codex/2026-11-13/new-chat/work/v5_1-validation-build/Release/test_hybrid_fused.exe"
+Directory: C:/Users/20206/Documents/Codex/2026-11-13/new-chat/work/v5_1-validation-build
+"test_hybrid_fused" start time: Nov 14 15:50 中国标准时间
+Output:
+----------------------------------------------------------
+PASS fused 2D Poisson (six schedule/chunk cases)
+PASS fused 3D Poisson (six schedule/chunk cases)
+PASS fused unequal/asymmetric/duplicate-column dependencies (six schedule/chunk cases)
+PASS fused empty halos (six schedule/chunk cases)
+PASS fused empty rank (six schedule/chunk cases)
+PASS zero RHS, iteration limits, true residual, and breakdown exits
+<end of output>
+Test time =   0.10 sec
+----------------------------------------------------------
+Test Passed.
+"test_hybrid_fused" end time: Nov 14 15:50 中国标准时间
+"test_hybrid_fused" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/6 Testing: test_hybrid_pcg
+4/6 Test: test_hybrid_pcg
+Command: "C:/Program Files/Microsoft MPI/Bin/mpiexec.exe" "-n" "2" "C:/Users/20206/Documents/Codex/2026-11-13/new-chat/work/v5_1-validation-build/Release/test_hybrid_pcg.exe"
+Directory: C:/Users/20206/Documents/Codex/2026-11-13/new-chat/work/v5_1-validation-build
+"test_hybrid_pcg" start time: Nov 14 15:50 中国标准时间
+Output:
+----------------------------------------------------------
+CG=53 PCG=33 residual=9.50625e-10
+CG=31 PCG=26 residual=4.67693e-10
+CG=10 PCG=7 residual=9.17277e-11
+CG=1 PCG=1 residual=0
+Rank 0 preconditioner setup: Block SGS: diagonal must exist and be positive
+All V4 PCG/SGS/reference/edge/profile tests passed!
+<end of output>
+Test time =   2.07 sec
+----------------------------------------------------------
+Test Passed.
+"test_hybrid_pcg" end time: Nov 14 15:50 中国标准时间
+"test_hybrid_pcg" time elapsed: 00:00:02
+----------------------------------------------------------
+
+5/6 Testing: test_hybrid_graph
+5/6 Test: test_hybrid_graph
+Command: "C:/Program Files/Microsoft MPI/Bin/mpiexec.exe" "-n" "2" "C:/Users/20206/Documents/Codex/2026-11-13/new-chat/work/v5_1-validation-build/Release/test_hybrid_graph.exe"
+Directory: C:/Users/20206/Documents/Codex/2026-11-13/new-chat/work/v5_1-validation-build
+"test_hybrid_graph" start time: Nov 14 15:50 中国标准时间
+Output:
+----------------------------------------------------------
+Graph PCG type=0 k=32 residual=7.09289e-10
+Rank 0 preconditioner setup: Graph SGS: positive diagonal required
+Graph PCG type=1 k=22 residual=9.54223e-10
+Graph PCG type=2 k=9 residual=3.58082e-10
+All graph SGS/METIS/reference/PCG tests passed
+<end of output>
+Test time =   0.74 sec
+----------------------------------------------------------
+Test Passed.
+"test_hybrid_graph" end time: Nov 14 15:50 中国标准时间
+"test_hybrid_graph" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/6 Testing: test_cg_graph_partition
+6/6 Test: test_cg_graph_partition
+Command: "C:/Program Files/Microsoft MPI/Bin/mpiexec.exe" "-n" "2" "C:/Users/20206/Documents/Codex/2026-11-13/new-chat/work/v5_1-validation-build/Release/test_cg_graph_partition.exe"
+Directory: C:/Users/20206/Documents/Codex/2026-11-13/new-chat/work/v5_1-validation-build
+"test_cg_graph_partition" start time: Nov 14 15:50 中国标准时间
+Output:
+----------------------------------------------------------
+Graph MPI layout type=0 mode=0 k=58 residual=9.03693e-11
+Graph MPI layout type=0 mode=1 k=40 residual=5.8549e-11
+Graph MPI layout type=0 mode=2 k=38 residual=8.35839e-11
+Graph MPI layout type=1 mode=0 k=32 residual=9.27207e-11
+Graph MPI layout type=1 mode=1 k=25 residual=3.99819e-11
+Graph MPI layout type=1 mode=2 k=23 residual=5.73028e-11
+Graph MPI layout type=2 mode=0 k=4 residual=2.95509e-16
+Graph MPI layout type=2 mode=1 k=7 residual=3.86182e-11
+Graph MPI layout type=2 mode=2 k=8 residual=1.48453e-11
+All matrix graph CG/PCG/permutation/Halo tests passed
+<end of output>
+Test time =   0.69 sec
+----------------------------------------------------------
+Test Passed.
+"test_cg_graph_partition" end time: Nov 14 15:50 中国标准时间
+"test_cg_graph_partition" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Nov 14 15:50 中国标准时间

@@ -1,0 +1,11 @@
+solver,matrix_name,n,nnz,ranks,threads,run_index,iterations,converged,solve_seconds,true_relative_residual,relative_solution_error,schedule,chunk_size,preconditioner,blocks_per_rank,rhs_mode,reference_solution_available,block_partition,matrix_partition,matrix_setup_seconds
+hybrid,thermal2,1228045,8580313,2,4,1,3231,1,52.738715350999996,9.876174710796773e-09,,static,0,block-sgs,4,file,0,contiguous,contiguous,0.19995529300000001
+hybrid,thermal2,1228045,8580313,2,4,2,3231,1,45.179300671000021,9.9099850913088986e-09,,static,0,block-sgs,4,file,0,contiguous,contiguous,0.19995529300000001
+hybrid,thermal2,1228045,8580313,2,4,3,3231,1,45.547589491000053,9.9214568668626633e-09,,static,0,block-sgs,4,file,0,contiguous,contiguous,0.19995529300000001
+hybrid,thermal2,1228045,8580313,2,4,4,3231,1,45.591224339000007,9.9323634873725661e-09,,static,0,block-sgs,4,file,0,contiguous,contiguous,0.19995529300000001
+hybrid,thermal2,1228045,8580313,2,4,5,3231,1,43.70796585100004,9.9428521301982243e-09,,static,0,block-sgs,4,file,0,contiguous,contiguous,0.19995529300000001
+hybrid,thermal2,1228045,8580313,2,4,6,3231,1,43.998238660000027,9.8901294020795679e-09,,static,0,block-sgs,4,file,0,contiguous,contiguous,0.19995529300000001
+hybrid,thermal2,1228045,8580313,2,4,7,3231,1,43.444122629000049,9.9002705746363159e-09,,static,0,block-sgs,4,file,0,contiguous,contiguous,0.19995529300000001
+hybrid,thermal2,1228045,8580313,2,4,8,3231,1,45.58713126300006,9.8603705882204395e-09,,static,0,block-sgs,4,file,0,contiguous,contiguous,0.19995529300000001
+hybrid,thermal2,1228045,8580313,2,4,9,3231,1,47.544964370999992,9.9212730377291844e-09,,static,0,block-sgs,4,file,0,contiguous,contiguous,0.19995529300000001
+hybrid,thermal2,1228045,8580313,2,4,10,3231,1,43.762018298000044,9.8497071728349518e-09,,static,0,block-sgs,4,file,0,contiguous,contiguous,0.19995529300000001

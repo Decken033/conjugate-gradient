@@ -1,0 +1,19 @@
+Start testing: Nov 14 15:29 中国标准时间
+----------------------------------------------------------
+5/5 Testing: test_hybrid_graph
+5/5 Test: test_hybrid_graph
+Command: "C:/Program Files/Microsoft MPI/Bin/mpiexec.exe" "-n" "2" "C:/Users/20206/Documents/Codex/2026-11-13/new-chat/work/v5-no-metis-build/Release/test_hybrid_graph.exe"
+Directory: C:/Users/20206/Documents/Codex/2026-11-13/new-chat/work/v5-no-metis-build
+"test_hybrid_graph" start time: Nov 14 15:29 中国标准时间
+Output:
+----------------------------------------------------------
+Explicit graph-disabled error test passed
+<end of output>
+Test time =   0.08 sec
+----------------------------------------------------------
+Test Passed.
+"test_hybrid_graph" end time: Nov 14 15:29 中国标准时间
+"test_hybrid_graph" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Nov 14 15:29 中国标准时间

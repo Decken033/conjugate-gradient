@@ -1,0 +1,2 @@
+solver,matrix_name,n,nnz,ranks,threads,run_index,iterations,converged,solve_seconds,true_relative_residual,relative_solution_error,schedule,chunk_size,preconditioner,blocks_per_rank,rhs_mode,reference_solution_available,block_partition,matrix_partition,matrix_setup_seconds
+hybrid,poisson_2d_17,289,1377,2,4,1,36,1,0.032544500005315058,8.0846973174332619e-09,3.6854544876951206e-09,static,0,block-sgs,4,manufactured,1,contiguous,graph,0.0080676999932620674

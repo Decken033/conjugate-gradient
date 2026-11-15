@@ -1,0 +1,41 @@
+Start testing: Nov 13 04:34 中国标准时间
+----------------------------------------------------------
+1/2 Testing: test_hybrid_halo
+1/2 Test: test_hybrid_halo
+Command: "C:/Program Files/Microsoft MPI/Bin/mpiexec.exe" "-n" "2" "C:/Users/20206/Documents/Codex/2026-11-13/new-chat/work/v2-validation-build/Release/test_hybrid_halo.exe"
+Directory: C:/Users/20206/Documents/Codex/2026-11-13/new-chat/work/v2-validation-build
+"test_hybrid_halo" start time: Nov 13 04:34 中国标准时间
+Output:
+----------------------------------------------------------
+PASS 2D Poisson, all schedules
+PASS 3D Poisson
+PASS unequal partition, asymmetric/deduplicated halo
+PASS empty halos
+PASS zero local rows on one rank
+PASS 512x512 halo payload = 512 doubles per rank
+<end of output>
+Test time =   0.12 sec
+----------------------------------------------------------
+Test Passed.
+"test_hybrid_halo" end time: Nov 13 04:34 中国标准时间
+"test_hybrid_halo" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/2 Testing: test_hybrid_cg
+2/2 Test: test_hybrid_cg
+Command: "C:/Program Files/Microsoft MPI/Bin/mpiexec.exe" "-n" "2" "C:/Users/20206/Documents/Codex/2026-11-13/new-chat/work/v2-validation-build/Release/test_hybrid_cg.exe"
+Directory: C:/Users/20206/Documents/Codex/2026-11-13/new-chat/work/v2-validation-build
+"test_hybrid_cg" start time: Nov 13 04:34 中国标准时间
+Output:
+----------------------------------------------------------
+Hybrid CG passed: ranks=2 threads/rank=4 iterations=29 residual=6.53759e-09 solution_error=9.97462e-10
+All Hybrid CG tests passed!
+<end of output>
+Test time =   0.09 sec
+----------------------------------------------------------
+Test Passed.
+"test_hybrid_cg" end time: Nov 13 04:34 中国标准时间
+"test_hybrid_cg" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Nov 13 04:34 中国标准时间

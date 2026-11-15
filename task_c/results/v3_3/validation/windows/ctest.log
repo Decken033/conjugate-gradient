@@ -1,0 +1,93 @@
+Start testing: Nov 13 11:04 中国标准时间
+----------------------------------------------------------
+1/4 Testing: test_hybrid_halo
+1/4 Test: test_hybrid_halo
+Command: "C:/Program Files/Microsoft MPI/Bin/mpiexec.exe" "-n" "2" "C:/Users/20206/Documents/Codex/2026-11-13/new-chat/work/v3_3-validation-build/Release/test_hybrid_halo.exe"
+Directory: C:/Users/20206/Documents/Codex/2026-11-13/new-chat/work/v3_3-validation-build
+"test_hybrid_halo" start time: Nov 13 11:04 中国标准时间
+Output:
+----------------------------------------------------------
+PASS 2D Poisson, all schedules
+PASS 3D Poisson
+PASS unequal partition, asymmetric/deduplicated halo
+PASS empty halos
+PASS zero local rows on one rank
+PASS 512x512 halo payload = 512 doubles per rank
+PASS mapped index width = 32 bits; storage = 2617344 bytes/rank
+<end of output>
+Test time =   0.12 sec
+----------------------------------------------------------
+Test Passed.
+"test_hybrid_halo" end time: Nov 13 11:04 中国标准时间
+"test_hybrid_halo" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/4 Testing: test_hybrid_cg
+2/4 Test: test_hybrid_cg
+Command: "C:/Program Files/Microsoft MPI/Bin/mpiexec.exe" "-n" "2" "C:/Users/20206/Documents/Codex/2026-11-13/new-chat/work/v3_3-validation-build/Release/test_hybrid_cg.exe"
+Directory: C:/Users/20206/Documents/Codex/2026-11-13/new-chat/work/v3_3-validation-build
+"test_hybrid_cg" start time: Nov 13 11:04 中国标准时间
+Output:
+----------------------------------------------------------
+Hybrid CG passed: ranks=2 threads/rank=4 iterations=29 residual=6.53759e-09 solution_error=9.97462e-10
+All Hybrid CG tests passed!
+<end of output>
+Test time =   0.10 sec
+----------------------------------------------------------
+Test Passed.
+"test_hybrid_cg" end time: Nov 13 11:04 中国标准时间
+"test_hybrid_cg" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/4 Testing: test_hybrid_fused
+3/4 Test: test_hybrid_fused
+Command: "C:/Program Files/Microsoft MPI/Bin/mpiexec.exe" "-n" "2" "C:/Users/20206/Documents/Codex/2026-11-13/new-chat/work/v3_3-validation-build/Release/test_hybrid_fused.exe"
+Directory: C:/Users/20206/Documents/Codex/2026-11-13/new-chat/work/v3_3-validation-build
+"test_hybrid_fused" start time: Nov 13 11:04 中国标准时间
+Output:
+----------------------------------------------------------
+PASS fused 2D Poisson (six schedule/chunk cases)
+PASS fused 3D Poisson (six schedule/chunk cases)
+PASS fused unequal/asymmetric/duplicate-column dependencies (six schedule/chunk cases)
+PASS fused empty halos (six schedule/chunk cases)
+PASS fused empty rank (six schedule/chunk cases)
+PASS zero RHS, iteration limits, true residual, and breakdown exits
+<end of output>
+Test time =   0.10 sec
+----------------------------------------------------------
+Test Passed.
+"test_hybrid_fused" end time: Nov 13 11:04 中国标准时间
+"test_hybrid_fused" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/4 Testing: test_hybrid_persistent
+4/4 Test: test_hybrid_persistent
+Command: "C:/Program Files/Microsoft MPI/Bin/mpiexec.exe" "-n" "2" "C:/Users/20206/Documents/Codex/2026-11-13/new-chat/work/v3_3-validation-build/Release/test_hybrid_persistent.exe"
+Directory: C:/Users/20206/Documents/Codex/2026-11-13/new-chat/work/v3_3-validation-build
+"test_hybrid_persistent" start time: Nov 13 11:04 中国标准时间
+Output:
+----------------------------------------------------------
+PASS persistent 2D schedules/chunks threads=4 iterations=21 reference=21 restarts=0
+PASS persistent 2D schedules/chunks threads=4 iterations=21 reference=21 restarts=0
+PASS persistent 2D schedules/chunks threads=4 iterations=21 reference=21 restarts=0
+PASS persistent 2D schedules/chunks threads=4 iterations=21 reference=21 restarts=0
+PASS persistent 2D schedules/chunks threads=4 iterations=21 reference=21 restarts=0
+PASS persistent 2D schedules/chunks threads=4 iterations=21 reference=21 restarts=0
+PASS persistent 3D uneven partition threads=4 iterations=7 reference=7 restarts=0
+PASS persistent general SPD CSR threads=4 iterations=9 reference=9 restarts=0
+PASS persistent empty rank threads=4 iterations=1 reference=1 restarts=0
+PASS persistent iteration limit threads=4 iterations=0 reference=0 restarts=0
+PASS persistent iteration limit threads=4 iterations=1 reference=1 restarts=0
+PASS persistent true-residual restart threads=4 iterations=160 reference=160 restarts=2
+PASS persistent different team size threads=1 iterations=21 reference=21 restarts=0
+PASS persistent different team size threads=2 iterations=21 reference=21 restarts=0
+PASS persistent zero RHS and synchronized error exits
+<end of output>
+Test time =   2.17 sec
+----------------------------------------------------------
+Test Passed.
+"test_hybrid_persistent" end time: Nov 13 11:04 中国标准时间
+"test_hybrid_persistent" time elapsed: 00:00:02
+----------------------------------------------------------
+
+End testing: Nov 13 11:04 中国标准时间

@@ -1,0 +1,3 @@
+solver,matrix_name,n,nnz,ranks,threads,run_index,iterations,converged,solve_seconds,true_relative_residual,relative_solution_error,schedule,chunk_size
+hybrid,poisson_2d_512,262144,1308672,2,4,1,894,1,3.8504842999991524,9.5260752903049548e-09,2.2111836731971962e-08,static,0
+hybrid,poisson_2d_512,262144,1308672,2,4,2,894,1,3.8891896000004635,9.5260750822047307e-09,2.2111836697688426e-08,static,0

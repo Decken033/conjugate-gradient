@@ -87,3 +87,8 @@ results/gpu_evidence/*
 /task_c/handoff/data/
 /task_c/v1_profile/results/
 /task_c/v1_profile/data/
+
+# Include the complete Task C reproduction inputs and historical evidence,
+# including files matched by generic build/log rules above. Task C's local
+# .gitignore still excludes new build/, results/runs/, and Python caches.
+!/task_c/**

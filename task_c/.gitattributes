@@ -1,1 +1,2 @@
-*/scripts/*.sh text eol=lf
+# Preserve exact distribution and original-snapshot bytes on every platform.
+** -text -whitespace

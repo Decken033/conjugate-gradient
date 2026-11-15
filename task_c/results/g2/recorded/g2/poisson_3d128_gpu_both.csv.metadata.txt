@@ -1,0 +1,23 @@
+version=G2
+backend=gpu
+GPU=NVIDIA GeForce RTX 4090; compute_capability=8.9; total_device_bytes=25250627584; CUDA_runtime=13000; CUDA_driver_supported=13000; cuBLAS=130101; block_size=256; vector_grid=8192; CSR_indices=int32; values=FP64; SpMV=fused_basic_CSR_row_thread; true_residual_SpMV=cuSPARSE_DEFAULT; preprocess=off; workspace_bytes=56967; resident_arrays=CSR,b,x,r,p,q; scalar_alpha_beta=host; no_MPI; GPU_fusion=both; reduction=fixed_tree_FP64; partial_buffers_bytes=131072; initial_H2D_bytes=200146948
+CG_HAS_CUDA=1
+precision=FP64
+preconditioner=none
+MPI_ranks=1
+CPU_threads=8
+CPU_schedule=static
+chunk=0
+GPU_block_size=256
+GPU_fusion=both
+repeats=10
+warmups=5
+tolerance=1e-08
+max_iterations=10000
+N=2097152
+nnz=14581760
+RHS_mode=manufactured
+matrix_argument=128
+RHS_path=
+compiler=13.3.0
+command="./build-g2/run_cg_benchmark" "3d" "128" "8" "static" "0" "10" "results/g2/poisson_3d128_gpu_both.csv" "5" "--backend" "gpu" "--gpu-fusion" "both" 

@@ -1,0 +1,3 @@
+rank,local_rows,send_elements,recv_elements,send_bytes,recv_bytes
+0,606926,508,495,4064,3960
+1,621119,495,508,3960,4064

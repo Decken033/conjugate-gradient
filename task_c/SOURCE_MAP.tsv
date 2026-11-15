@@ -1,0 +1,14 @@
+version	original_directory
+v0	Conjugate_Gradient_Ops_Profiling_V0/conjugate-gradient-profiling
+v1	Conjugate_Gradient_V1_Profiling/conjugate-gradient-v1-profiling
+v2	v2_hybrid_halo_exchange
+v3_1	v3_1_hybrid_csr_index32
+v3_2	v3_2_hybrid_csr_fused
+v3_3	v3_3_hybrid_csr_persistent
+v3_4	v3_4_hybrid_csr_simd_xr
+v4	v4_hybrid_pcg_block_sgs
+v5	v5_hybrid_pcg_graph_sgs
+v5_1	v5_1_hybrid_cg_graph
+g1	g1_gpu_resident
+g2	g2_gpu_fused
+g3	g3_gpu_csr_mapping_cache

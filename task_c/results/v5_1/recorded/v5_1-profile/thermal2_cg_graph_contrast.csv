@@ -1,0 +1,11 @@
+solver,matrix_name,n,nnz,ranks,threads,run_index,iterations,converged,solve_seconds,true_relative_residual,relative_solution_error,schedule,chunk_size,preconditioner,blocks_per_rank,rhs_mode,reference_solution_available,block_partition,matrix_partition,matrix_setup_seconds
+hybrid,thermal2,1228045,8580313,2,4,1,4617,1,36.87603591300001,9.9843580490041037e-09,,static,0,none,0,file,0,none,contiguous,0.206049976
+hybrid,thermal2,1228045,8580313,2,4,2,4615,1,36.738299622000028,9.955093377286223e-09,,static,0,none,0,file,0,none,contiguous,0.206049976
+hybrid,thermal2,1228045,8580313,2,4,3,4615,1,36.674086694999971,9.9991243346846565e-09,,static,0,none,0,file,0,none,contiguous,0.206049976
+hybrid,thermal2,1228045,8580313,2,4,4,4615,1,36.657383230999983,9.9809977549417625e-09,,static,0,none,0,file,0,none,contiguous,0.206049976
+hybrid,thermal2,1228045,8580313,2,4,5,4614,1,36.603623255000002,9.9901706908324171e-09,,static,0,none,0,file,0,none,contiguous,0.206049976
+hybrid,thermal2,1228045,8580313,2,4,6,4617,1,36.906752958000027,9.9845197476703464e-09,,static,0,none,0,file,0,none,contiguous,0.206049976
+hybrid,thermal2,1228045,8580313,2,4,7,4617,1,36.656988753999997,9.9942444075148103e-09,,static,0,none,0,file,0,none,contiguous,0.206049976
+hybrid,thermal2,1228045,8580313,2,4,8,4617,1,36.124572613999987,9.9427993742894141e-09,,static,0,none,0,file,0,none,contiguous,0.206049976
+hybrid,thermal2,1228045,8580313,2,4,9,4617,1,36.922094520999963,9.9623833626900449e-09,,static,0,none,0,file,0,none,contiguous,0.206049976
+hybrid,thermal2,1228045,8580313,2,4,10,4617,1,36.992560935000029,9.936322647731601e-09,,static,0,none,0,file,0,none,contiguous,0.206049976

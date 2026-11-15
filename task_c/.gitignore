@@ -1,0 +1,6 @@
+/build/
+/results/runs/
+__pycache__/
+*.pyc
+# Restored from the versioned gzip archive; original bytes remain hash-verified.
+/data/thermal2/thermal2.mtx

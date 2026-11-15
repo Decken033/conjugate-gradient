@@ -1,0 +1,3 @@
+matrix_partition,rank,backend,seed,balance_target,rows,nnz,work,send_elements,recv_elements,cross_entries,baseline_rows,baseline_nnz,baseline_send_elements,baseline_recv_elements,row_imbalance,work_imbalance,target_balance_met,metis_volume,graph_build_seconds,graph_partition_seconds,permutation_seconds,matrix_setup_seconds
+contiguous,0,original-contiguous,0,1.05,614023,4305207,4305207,128944,51064,189590,614023,4305207,128944,51064,1.0000008143024075,1.0035081470804155,1,0,0,0,0,0.13138230000913609
+contiguous,1,original-contiguous,0,1.05,614022,4275106,4275106,51064,128944,189590,614022,4275106,51064,128944,1.0000008143024075,1.0035081470804155,1,0,0,0,0,0.13138230000913609

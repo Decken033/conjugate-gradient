@@ -1,0 +1,48 @@
+[
+  {
+    "file": "hybrid_2d512_r2_t4_v4_none_windows.csv",
+    "runs": 1,
+    "iterations": [
+      894
+    ],
+    "max_true_residual": 9.526075109195034e-09,
+    "max_solution_error": 2.2111836698907363e-08
+  },
+  {
+    "file": "hybrid_2d512_r2_t4_v4_pcg_windows.csv",
+    "runs": 2,
+    "iterations": [
+      396,
+      396
+    ],
+    "max_true_residual": 9.31460436369805e-09,
+    "max_solution_error": 3.789935396507247e-07
+  },
+  {
+    "file": "hybrid_3d128_r2_t4_v4_none_windows.csv",
+    "runs": 1,
+    "iterations": [
+      296
+    ],
+    "max_true_residual": 9.785942017159075e-09,
+    "max_solution_error": 1.5043915115620168e-08
+  },
+  {
+    "file": "hybrid_3d128_r2_t4_v4_pcg_windows.csv",
+    "runs": 1,
+    "iterations": [
+      155
+    ],
+    "max_true_residual": 9.899492839035306e-09,
+    "max_solution_error": 5.014334622747213e-08
+  },
+  {
+    "file": "hybrid_thermal2_real_r2_t4_v4_pcg_windows.csv",
+    "runs": 1,
+    "iterations": [
+      3231
+    ],
+    "max_true_residual": 9.883988722128925e-09,
+    "max_solution_error": null
+  }
+]

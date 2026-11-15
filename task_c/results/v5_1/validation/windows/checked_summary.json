@@ -1,0 +1,42 @@
+{
+  "benchmarks": [
+    {
+      "file": "thermal2_cg_graph.csv",
+      "partition": "graph",
+      "iterations": 4614,
+      "residual": 9.967489194640235e-09,
+      "solve_seconds": 120.42806299999938,
+      "matrix_setup_seconds": 1.204476099999738
+    },
+    {
+      "file": "thermal2_cg_contiguous.csv",
+      "partition": "contiguous",
+      "iterations": 4616,
+      "residual": 9.986362301044809e-09,
+      "solve_seconds": 132.3515037999896,
+      "matrix_setup_seconds": 0.1313823000091361
+    },
+    {
+      "file": "poisson2d_cg_graph.csv",
+      "partition": "graph",
+      "iterations": 32,
+      "residual": 1.7567423003826577e-09,
+      "solve_seconds": 0.01823270000750199,
+      "matrix_setup_seconds": 0.005791399991721846
+    },
+    {
+      "file": "poisson2d_pcg_graph.csv",
+      "partition": "graph",
+      "iterations": 36,
+      "residual": 8.084697317433262e-09,
+      "solve_seconds": 0.03254450000531506,
+      "matrix_setup_seconds": 0.008067699993262067
+    }
+  ],
+  "thermal_halo_recv_elements": [
+    180008,
+    1003
+  ],
+  "halo_volume_reduction_pct": 99.44280254210925,
+  "verified_unchanged_vendor_files": 157
+}

@@ -1,0 +1,11 @@
+version,backend,phase,kind,seconds
+G3,gpu,backend_probe,setup_leaf,0.127099977
+G3,gpu,validation_device_info,setup_leaf,0.014624544999999999
+G3,gpu,library_stream_event_init,setup_leaf,0.112159836
+G3,gpu,device_allocations,setup_leaf,0.00090424699999999995
+G3,gpu,index_conversion,setup_leaf,0.036891541
+G3,gpu,initial_host_to_device,setup_leaf,0.011287584
+G3,gpu,descriptors_workspace,setup_leaf,0.000105529
+G3,gpu,p_cache_configuration,setup_leaf,4.8031000000000001e-05
+G3,gpu,other_backend_setup,setup_leaf,0.0027766720000000078
+G3,gpu,backend_setup_total,setup_total,0.30589796199999997

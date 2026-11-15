@@ -1,0 +1,35 @@
+Start testing: Nov 14 15:57 中国标准时间
+----------------------------------------------------------
+5/6 Testing: test_hybrid_graph
+5/6 Test: test_hybrid_graph
+Command: "C:/Program Files/Microsoft MPI/Bin/mpiexec.exe" "-n" "2" "C:/Users/20206/Documents/Codex/2026-11-13/new-chat/work/v5_1-no-metis-build/Release/test_hybrid_graph.exe"
+Directory: C:/Users/20206/Documents/Codex/2026-11-13/new-chat/work/v5_1-no-metis-build
+"test_hybrid_graph" start time: Nov 14 15:57 中国标准时间
+Output:
+----------------------------------------------------------
+Explicit graph-disabled error test passed
+<end of output>
+Test time =   0.17 sec
+----------------------------------------------------------
+Test Passed.
+"test_hybrid_graph" end time: Nov 14 15:57 中国标准时间
+"test_hybrid_graph" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/6 Testing: test_cg_graph_partition
+6/6 Test: test_cg_graph_partition
+Command: "C:/Program Files/Microsoft MPI/Bin/mpiexec.exe" "-n" "2" "C:/Users/20206/Documents/Codex/2026-11-13/new-chat/work/v5_1-no-metis-build/Release/test_cg_graph_partition.exe"
+Directory: C:/Users/20206/Documents/Codex/2026-11-13/new-chat/work/v5_1-no-metis-build
+"test_cg_graph_partition" start time: Nov 14 15:57 中国标准时间
+Output:
+----------------------------------------------------------
+Explicit matrix graph-disabled test passed
+<end of output>
+Test time =   0.14 sec
+----------------------------------------------------------
+Test Passed.
+"test_cg_graph_partition" end time: Nov 14 15:57 中国标准时间
+"test_cg_graph_partition" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Nov 14 15:57 中国标准时间

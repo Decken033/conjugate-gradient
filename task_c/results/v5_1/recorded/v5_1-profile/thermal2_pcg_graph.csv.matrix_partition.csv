@@ -1,0 +1,3 @@
+matrix_partition,rank,backend,seed,balance_target,rows,nnz,work,send_elements,recv_elements,cross_entries,baseline_rows,baseline_nnz,baseline_send_elements,baseline_recv_elements,row_imbalance,work_imbalance,target_balance_met,metis_volume,graph_build_seconds,graph_partition_seconds,permutation_seconds,matrix_setup_seconds
+graph,0,bundled-metis-volume,42,1.05,584917,4087220,4087220,512,498,1009,614023,4305207,128944,51064,1.0474013574421133,1.0473028198388568,1,1010,0.42209430599999997,0.46708570700000002,0.082673166000000076,1.139626121
+graph,1,bundled-metis-volume,42,1.05,643128,4493093,4493093,498,512,1009,614022,4275106,51064,128944,1.0474013574421133,1.0473028198388568,1,1010,0.42209430599999997,0.46708570700000002,0.082673166000000076,1.139626121

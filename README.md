@@ -1,14 +1,16 @@
 # DSA5208: standalone Conjugate Gradient experiments
 
-Three independent tasks solve sparse SPD systems using double-precision CG. Each package preserves its own historical numerical implementation and benchmark methodology. There is no root CMake build or shared runtime dependency between tasks.
+Three independent tasks solve sparse SPD systems using double-precision CG. Tasks A and B preserve their historical implementations and benchmark methodology. Task C contains the complete supplied CPU/hybrid and CUDA optimization reproduction package. There is no root CMake build or shared runtime dependency between tasks.
 
 | Task | Package and instructions | Dependencies |
 |---|---|---|
 | A: serial, CPU OpenMP, optional GPU | [Task A](task_a/README.md) | C++17, CMake >=3.20, CPU OpenMP; optional NVHPC GPU toolchain |
 | B: MPI | [Task B](task_b/README.md) | LP64 Linux, C++17, CMake >=3.20, MPI; Python 3 for tests |
-| C: hybrid MPI/OpenMP | [Task C overview](task_c/README.md) | C++17, CMake >=3.20, MPI, CPU OpenMP |
-| C handoff: unprofiled WSL experiments | [Handoff](task_c/handoff/README.md) | Recorded Ubuntu 24.04/WSL2 environment |
-| C V1: workspace reuse and profiling | [V1 profiling](task_c/v1_profile/README.md) | Python 3 for profile summaries; original profiled comparators included |
+| C: complete optimization reproduction workflow | [Task C](task_c/README.md) | Python >=3.8, C++17, CMake >=3.20, OpenMP; MPI for hybrid; optional CUDA/cuSPARSE/cuBLAS |
+
+Task C was replaced on 15 November 2026 with the supplied `Optimization_history/CG_HPC_Reproducible` snapshot. It includes 13 independent experiments (V0 through V5.1 and G1 through G3), original inputs, archived results, correctness tests, run recipes and SHA-256 manifests. The former `task_c/handoff` and `task_c/v1_profile` layouts remain available in Git history. The preparation-stage manifest and 13 November Vanda report describe those former layouts, not verification of the new package.
+
+Integration changes inside the supplied package comprise exact-byte Git attributes, lossless matrix compression and automatic restoration in the packaging helpers, [source provenance](task_c/SOURCE_PROVENANCE.md), documentation and the corresponding `SHA256SUMS` updates. Experiment sources, restored input bytes and archived outputs retain their supplied bytes.
 
 ## Build and correctness tests
 
@@ -38,18 +40,14 @@ cmake --build task_b/build --parallel 4
 ctest --test-dir task_b/build --output-on-failure --no-tests=error -j 1
 ```
 
-Build Task C variants separately. The handoff's historical environment was WSL, not Vanda. On Vanda the V1 documentation specifies CMake/3.27.6-GCCcore-13.2.0 and openmpi/gcc/64/4.1.8. Use fresh caches when changing toolchains. Allocate four MPI slots and eight cores for either variant's tests.
+Task C uses its own build/test/run helpers. Its matrix is bundled as a gzip archive in ordinary Git; the integrity command automatically restores and verifies the original 163 MB input using Python's standard library. The commands below target Linux with MPI and OpenMP available; select cluster modules appropriate to that environment. Each version has a separate build directory. Consult [Task C requirements and experiment guides](task_c/README.md) and [validation limits](task_c/VALIDATION.md) before selecting CPU or CUDA cases.
 
 ```bash
-cmake -S task_c/handoff -B task_c/handoff/build -DCMAKE_BUILD_TYPE=Release \
-  -DCMAKE_CXX_COMPILER=g++ -DMPI_CXX_COMPILER=mpicxx -DBUILD_TESTING=ON
-cmake --build task_c/handoff/build --parallel 4
-ctest --test-dir task_c/handoff/build --output-on-failure --no-tests=error -j 1
-
-cmake -S task_c/v1_profile -B task_c/v1_profile/build -DCMAKE_BUILD_TYPE=Release \
-  -DCMAKE_CXX_COMPILER=g++ -DMPI_CXX_COMPILER=mpicxx -DBUILD_TESTING=ON
-cmake --build task_c/v1_profile/build --parallel 4
-ctest --test-dir task_c/v1_profile/build --output-on-failure --no-tests=error -j 1
+# From the Git repository root; no Git LFS setup is needed.
+cd task_c
+python3 scripts/check.py integrity
+bash scripts/build.sh v3_2 default
+bash scripts/test.sh v3_2 default
 ```
 
 ## Benchmark entry points
@@ -68,16 +66,12 @@ mkdir -p results/mpi
 mpirun -np 4 --map-by slot --bind-to core ./build/run_mpi_benchmark \
   2d 512 10 results/mpi/mpi_2d512_p4.csv 4
 
-# From task_c/handoff: original unprofiled configuration
-mkdir -p results/hybrid
-OMP_PROC_BIND=true OMP_PLACES=cores mpirun -np 2 ./build/run_hybrid_benchmark \
-  2d 256 4 static 0 5 results/hybrid/hybrid_2d256_r2_t4_static.csv 1
-
-# From task_c/v1_profile: original profiled V1 campaign
-BUILD_DIR=build bash scripts/run_hybrid_v1_profile_2x4.sh
+# From task_c: small end-to-end check, then the full recorded configuration
+bash experiments/v3_2/run.sh hybrid_2d512_r2_t4_v3_2_profile smoke
+bash experiments/v3_2/run.sh hybrid_2d512_r2_t4_v3_2_profile full
 ```
 
-V1 retains grid512, two ranks/four threads, static/0, ten measurements/five warmups, original profiling overhead and per-rank sidecars. Handoff scheduling cases include grids64/256, two ranks/four threads and five measurements/one warmup. Their timing series are not interchangeable.
+Task C formal recipes default to five warmups and ten measured solves; smoke recipes use smaller inputs and one warmup/one measurement. New outputs go under `task_c/results/runs/`, separate from archived evidence. Version guides list the complete recorded cases and commands. V3.3/V3.4 branch from V3.2; G2/G3 independently branch from G1. G1-G3 use a single process and a single CUDA GPU. Preserve the documented timing boundaries and RHS distinctions when comparing versions.
 
 For PBS campaigns, from `task_a` export `TASK_A_DIR="$PWD"`; from `task_b` export `TASK_B_DIR="$PWD"`. Submit with your authorized account, for example:
 
@@ -98,7 +92,7 @@ See [GPU compilation and execution](task_a/README.md). Load the documented CMake
 
 ## thermal2 dataset on Linux/Vanda
 
-Poisson matrices are generated; no archived CSV is needed. From the package directory that will run thermal2, use the original [University of Florida archive](https://www.cise.ufl.edu/research/sparse/MM/Schmid/thermal2.tar.gz), corresponding to [SuiteSparse Schmid/thermal2](https://sparse.tamu.edu/Schmid/thermal2):
+For Tasks A and B, Poisson matrices are generated and thermal2 is downloaded separately. From the Task A or Task B package directory, use the original [University of Florida archive](https://www.cise.ufl.edu/research/sparse/MM/Schmid/thermal2.tar.gz), corresponding to [SuiteSparse Schmid/thermal2](https://sparse.tamu.edu/Schmid/thermal2):
 
 ```bash
 mkdir -p data/suitesparse
@@ -109,19 +103,21 @@ tar -xzf data/suitesparse/thermal2.tar.gz -C data/suitesparse
 head -n 1 data/suitesparse/thermal2/thermal2.mtx
 ```
 
-Expected header: `%%MatrixMarket matrix coordinate real symmetric`. The historical loaded matrix has 1,228,045 rows and 8,580,313 expanded CSR entries. Pass `data/suitesparse/thermal2/thermal2.mtx` to the runner; Task A GPU/Task B recipes also accept the documented `THERMAL2_PATH` override. No verified checksum is supplied and current network availability was not tested. The accompanying `thermal2_b.mtx` is not used: runners manufacture `b=A*ones`, with a zero initial guess, tolerance 1e-8 and maximum 10000 iterations. Dataset files are local generated inputs, excluded from Git.
+Expected header: `%%MatrixMarket matrix coordinate real symmetric`. The historical loaded matrix has 1,228,045 rows and 8,580,313 expanded CSR entries. Pass `data/suitesparse/thermal2/thermal2.mtx` to the runner; Task A GPU/Task B recipes also accept the documented `THERMAL2_PATH` override. No verified checksum is supplied for this separate download and current network availability was not tested. Task A/B runners manufacture `b=A*ones`, with a zero initial guess, tolerance 1e-8 and maximum 10000 iterations; their downloaded data stays excluded from Git.
+
+Task C instead includes its losslessly compressed matrix (`task_c/data/thermal2/thermal2.mtx.gz`) and original RHS, with hashes in `task_c/SHA256SUMS`. The integrity command or a full thermal2 run automatically restores the original matrix bytes; no separate download or Git LFS budget is needed. Original-RHS recipes explicitly pass `--rhs`; older manufactured-RHS recipes use `b=A*ones`. See [Task C input documentation](task_c/data/README.md). These RHS choices represent different experiments.
 
 ## Reports, provenance and verification status
 
 - [Task A report](REPORT_TASK_A.md), [Task A methodology](docs/task_a/benchmark_methodology.md), [Task B report](REPORT_TASK_B.md), [Task B evidence](docs/task_b/evidence/README.md).
 - [Historical handoff/archive index](docs/archive/README.md), including original reports, scheduling evidence and the exact cleanup inventory. Existing `results/` evidence is retained for report verification, not used as benchmark input.
-- [Task A provenance](task_a/SOURCE_PROVENANCE.md), [Task B provenance](task_b/SOURCE_PROVENANCE.md), [Task C provenance](task_c/SOURCE_PROVENANCE.md), [source manifest](STANDALONE_SOURCE_MANIFEST.md).
+- [Task A provenance](task_a/SOURCE_PROVENANCE.md), [Task B provenance](task_b/SOURCE_PROVENANCE.md), [Task C provenance](task_c/SOURCE_PROVENANCE.md), [Task C source map](task_c/SOURCE_MAP.tsv), [Task C original-file hashes](task_c/scripts/original_files.json), [historical preparation manifest](STANDALONE_SOURCE_MANIFEST.md).
 
-Task A and historical Task B derive from 56ac360; Task B retains its documented three safety deviations outside the normal timed solver operations. Task C handoff derives from 56ac360 and V1 from 846239d. Protected integration work remains available separately. Profiled V0 source provenance and the final Task C report remain unresolved; neither variant reconstructs V0-to-V1 speedups. Complete original Task A scheduling scripts/raw OpenMP evidence and some historical build/placement fingerprints remain missing. Exact historical timing identity is not promised.
+Task A and historical Task B derive from 56ac360; Task B retains its documented three safety deviations outside the normal timed solver operations. The current Task C package is the supplied local reproduction snapshot, identified by its source map, original-file hashes and distribution checksums. Its source hashes identify those supplied files; they do not retrospectively establish missing historical remote/build provenance. Analysis and report figures are maintained separately. Complete original Task A scheduling scripts/raw OpenMP evidence and some historical build/placement fingerprints remain missing. Exact historical timing identity is not promised.
 
 Independent standalone compilation and runtime verification was completed on NUS Vanda on 13 November 2026. All four CPU packages built successfully, all 24 CPU CTests passed, and the Task A GPU build and correctness test passed on an NVIDIA A40. Representative benchmark executions, CSV generation, Task C V1 profiling, and actual CUDA kernel launches were verified. See [Vanda verification results](docs/VANDA_VERIFICATION_2026-11-13.md) for commands, numerical results, environment details, and limitations.
 
-For the verified NVHPC 24.7 GPU build, an explicit `-DCMAKE_CXX_FLAGS="--gcc-toolchain=$(which gcc)"` was required to resolve GCC startup-object paths on the tested Vanda node. See the verification report and Task A README. Historical performance campaigns were not reproduced in full; the profiled Task C V0 source remains unavailable. Original Task C MPI failure-path limitations remain; use identical valid arguments and appropriate allocations.
+For the verified NVHPC 24.7 GPU build, an explicit `-DCMAKE_CXX_FLAGS="--gcc-toolchain=$(which gcc)"` was required to resolve GCC startup-object paths on the tested Vanda node. See the verification report and Task A README. Historical performance campaigns were not reproduced in full. The 13 November Task C checks apply to the former handoff/V1 layouts. For the replacement package, [Task C validation](task_c/VALIDATION.md) records the supplied Windows correctness checks, archived evidence checks and platform limitations; it does not claim new CUDA or Vanda execution of the replacement.
 
 From the repository root, these Python checks validate archived evidence only:
 

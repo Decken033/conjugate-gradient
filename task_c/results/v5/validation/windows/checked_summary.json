@@ -1,0 +1,41 @@
+{
+  "benchmarks": [
+    {
+      "file": "hybrid_2d16_v5_contiguous_windows.csv",
+      "iterations": 31,
+      "mode": "contiguous",
+      "true_residual": 7.0510094081765135e-09,
+      "seconds": 0.01630650000879541
+    },
+    {
+      "file": "hybrid_2d16_v5_none_windows.csv",
+      "iterations": 29,
+      "mode": "none",
+      "true_residual": 6.537593428537128e-09,
+      "seconds": 0.037297899994882755
+    },
+    {
+      "file": "hybrid_thermal2_real_r2_t4_v5_contiguous_windows.csv",
+      "iterations": 3231,
+      "mode": "contiguous",
+      "true_residual": 9.911652613953265e-09,
+      "seconds": 115.6956280000013
+    },
+    {
+      "file": "hybrid_thermal2_real_r2_t4_v5_graph_windows.csv",
+      "iterations": 2988,
+      "mode": "graph",
+      "true_residual": 9.98706048190543e-09,
+      "seconds": 116.87292879998859
+    }
+  ],
+  "global_cut_pct": [
+    11.283783452942684,
+    5.313272040681868
+  ],
+  "global_raw_weight_cut_pct": [
+    12.421912915545967,
+    5.9150549781565696
+  ],
+  "iteration_reduction_vs_contiguous_pct": 7.520891364902504
+}

@@ -1,0 +1,4 @@
+Official upstream: https://github.com/KarypisLab/METIS
+Commit: f5ae915a84d3bbf1508b529af90292dd7085b9ec
+Tag: v5.2.1
+Vendored source is unmodified. Project uses cmake/BundledMetis.cmake; no network during build.

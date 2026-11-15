@@ -1,0 +1,28 @@
+Start testing: Nov 14 15:58 中国标准时间
+----------------------------------------------------------
+6/6 Testing: test_cg_graph_partition
+6/6 Test: test_cg_graph_partition
+Command: "C:/Program Files/Microsoft MPI/Bin/mpiexec.exe" "-n" "2" "C:/Users/20206/Documents/Codex/2026-11-13/new-chat/work/v5_1-relocation-build/Release/test_cg_graph_partition.exe"
+Directory: C:/Users/20206/Documents/Codex/2026-11-13/new-chat/work/v5_1-relocation-build
+"test_cg_graph_partition" start time: Nov 14 15:58 中国标准时间
+Output:
+----------------------------------------------------------
+Graph MPI layout type=0 mode=0 k=58 residual=9.03693e-11
+Graph MPI layout type=0 mode=1 k=40 residual=5.8549e-11
+Graph MPI layout type=0 mode=2 k=38 residual=8.35839e-11
+Graph MPI layout type=1 mode=0 k=32 residual=9.27207e-11
+Graph MPI layout type=1 mode=1 k=25 residual=3.99819e-11
+Graph MPI layout type=1 mode=2 k=23 residual=5.73028e-11
+Graph MPI layout type=2 mode=0 k=4 residual=2.95509e-16
+Graph MPI layout type=2 mode=1 k=7 residual=3.86183e-11
+Graph MPI layout type=2 mode=2 k=8 residual=1.48453e-11
+All matrix graph CG/PCG/permutation/Halo tests passed
+<end of output>
+Test time =   0.83 sec
+----------------------------------------------------------
+Test Passed.
+"test_cg_graph_partition" end time: Nov 14 15:58 中国标准时间
+"test_cg_graph_partition" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Nov 14 15:58 中国标准时间

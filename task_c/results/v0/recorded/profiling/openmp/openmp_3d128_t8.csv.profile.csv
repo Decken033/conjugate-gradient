@@ -1,0 +1,11 @@
+solver,rank,ranks,threads,operation,calls,total_seconds,avg_seconds
+openmp,0,1,8,spmv_allgatherv,0,0,0
+openmp,0,1,8,spmv_compute,2970,23.406361931000038,0.0078809299430976556
+openmp,0,1,8,dot_compute,5950,3.4659262710000012,0.00058250861697479008
+openmp,0,1,8,mpi_allreduce,0,0,0
+openmp,0,1,8,solution_residual_update,2960,6.6899872389999979,0.0022601308239864858
+openmp,0,1,8,direction_update,2950,2.2881184450000038,0.00077563337118644201
+openmp,0,1,8,true_residual_subtract,10,0.013928724999999999,0.0013928725
+openmp,0,1,8,collective_check,0,0,0
+openmp,0,1,8,solver_total,10,66.119485174999994,6.6119485174999992
+openmp,0,1,8,other_uninstrumented,1,30.255162563999953,30.255162563999953
